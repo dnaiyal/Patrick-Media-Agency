@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>CHODU CID | Premium Content Packages for Creators</title>
+    <meta name="description" content="CHODU CID provides premium, paid content packages for creators. We create viral shorts, engaging reels, and high-quality long-form content to accelerate your channel growth.">
+    <meta name="keywords" content="social media content, content agency, content creators, video editing, youtube shorts, instagram reels, content packages, CHODU CID">
+    <meta name="author" content="CHODU CID">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.choducid.com/"> <meta property="og:title" content="CHODU CID | Premium Content Packages for Creators">
+    <meta property="og:description" content="Accelerate your growth with professionally produced content packages. Viral shorts, engaging reels, and premium long-form videos.">
+    <meta property="og:image" content="https://www.choducid.com/og-image.jpg"> <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.choducid.com/"> <meta property="twitter:title" content="CHODU CID | Premium Content Packages for Creators">
+    <meta property="twitter:description" content="Accelerate your growth with professionally produced content packages. Viral shorts, engaging reels, and premium long-form videos.">
+    <meta property="twitter:image" content="https://www.choducid.com/og-image.jpg"> <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "CHODU CID",
+      "url": "https://www.choducid.com/",
+      "logo": "https://www.choducid.com/logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-555-555-5555",
+        "contactType": "customer service"
+      },
+      "sameAs": [
+        "https://www.youtube.com/your-channel",
+        "https://www.instagram.com/your-profile"
+      ]
+    }
+    </script>
+
+    <style>
+        /*
+        ============================================
+        TABLE OF CONTENTS
+        ============================================
+        1.  CUSTOMIZATION INSTRUCTIONS & VARIABLES
+        2.  BASE & RESET STYLES
+        3.  UTILITY CLASSES
+        4.  KEYFRAME ANIMATIONS
+        5.  HEADER & NAVIGATION
+        6.  HERO SECTION
+        7.  SERVICES SECTION
+        8.  PROCESS SECTION
+        9.  PORTFOLIO SECTION
+        10. PRICING SECTION
+        11. TEAM SECTION
+        12. TESTIMONIALS SECTION
+        13. FAQ SECTION
+        14. CONTACT SECTION
+        15. FOOTER SECTION
+        16. RESPONSIVE DESIGN (MEDIA QUERIES)
+        ============================================
+        */
+
+        /* 1. CUSTOMIZATION INSTRUCTIONS & VARIABLES
+        ---------------------------------------------
+        - To change brand colors, update the hex codes in the :root section below.
+        - To change fonts, update the font-family properties.
+        - All text content can be edited directly in the HTML body.
+        ---------------------------------------------
+        */
+        :root {
+            /* Colors: A powerful, modern dark theme with a vibrant purple/blue gradient accent */
+            --color-background: #0D1117; /* Very dark blue, almost black */
+            --color-surface: #161B22; /* Slightly lighter surface for cards */
+            --color-primary: #F0F6FC; /* Off-white for primary text */
+            --color-secondary: #8B949E; /* Grey for secondary text */
+            --color-border: rgba(240, 246, 252, 0.1);
+            
+            /* Accent Gradient: Used for CTAs and highlights */
+            --color-accent-start: #8A2BE2; /* BlueViolet */
+            --color-accent-end: #4F46E5;   /* Indigo */
+            --gradient-accent: linear-gradient(45deg, var(--color-accent-start), var(--color-accent-end));
+
+            /* Fonts */
+            --font-heading: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+
+            /* Spacing */
+            --spacing-xs: 0.5rem;   /* 8px */
+            --spacing-sm: 1rem;     /* 16px */
+            --spacing-md: 1.5rem;   /* 24px */
+            --spacing-lg: 2.5rem;   /* 40px */
+            --spacing-xl: 4rem;     /* 64px */
+            --spacing-section: 6rem; /* 96px */
+
+            /* Other */
+            --border-radius: 12px;
+            --transition-speed: 0.3s ease;
+            --shadow-light: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-strong: 0 10px 20px rgba(0,0,0,0.25);
+        }
+
+        /* 2. BASE & RESET STYLES */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-background);
+            color: var(--color-secondary);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.5rem; }
+
+        p {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color var(--transition-speed);
+        }
+
+        a:hover {
+            color: var(--color-accent-start);
+        }
+
+        ul {
+            list-style: none;
+        }
+       
+        img, svg {
+            max-width: 100%;
+            display: block;
+        }
+        
+        /* Accessibility: focus states */
+        :focus-visible {
+            outline: 2px solid var(--color-accent-start);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+        
+        /* Accessibility: reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        /* 3. UTILITY CLASSES */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        .section {
+            padding: var(--spacing-section) 0;
+        }
+
+        .section__header {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .section__header h2 {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .section__header p {
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: var(--spacing-sm) var(--spacing-lg);
+            border-radius: 50px;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            transition: all var(--transition-speed);
+            border: none;
+        }
+
+        .btn--primary {
+            background: var(--gradient-accent);
+            color: white;
+            box-shadow: 0 4px 15px rgba(138, 43, 226, 0.4);
+        }
+
+        .btn--primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 20px rgba(138, 43, 226, 0.6);
+            color: white;
+        }
+        
+        .btn--primary.pulse {
+            animation: pulse 2s infinite;
+        }
+
+        .btn--secondary {
+            background-color: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-border);
+        }
+        
+        .btn--secondary:hover {
+            background-color: var(--color-primary);
+            color: var(--color-background);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* 4. KEYFRAME ANIMATIONS */
+        @keyframes gradient-bg {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(138, 43, 226, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(138, 43, 226, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(138, 43, 226, 0); }
+        }
+
+        /* 5. HEADER & NAVIGATION */
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: var(--spacing-md) 0;
+            z-index: 1000;
+            transition: background-color var(--transition-speed), padding var(--transition-speed), box-shadow var(--transition-speed);
+        }
+
+        .site-header.sticky {
+            background-color: rgba(13, 17, 23, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: var(--spacing-sm) 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .site-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+        
+        .logo span {
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+        }
+
+        .main-nav ul {
+            display: flex;
+            gap: var(--spacing-lg);
+        }
+        .main-nav a {
+            font-weight: 500;
+            position: relative;
+            
+        }
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-accent);
+            transition: width var(--transition-speed);
+        }
+
+        .main-nav a:hover::after, .main-nav a.active::after {
+            width: 100%;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .hamburger {
+            width: 25px;
+            height: 2px;
+            background-color: var(--color-primary);
+            display: block;
+            position: relative;
+            transition: background-color 0.1s;
+        }
+
+        .hamburger::before, .hamburger::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 2px;
+            background-color: var(--color-primary);
+            transition: transform 0.3s ease;
+        }
+        
+        .hamburger::before { top: -8px; }
+        .hamburger::after { bottom: -8px; }
+        
+        /* 6. HERO SECTION */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            padding-top: 120px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(13, 17, 23, 0.8), rgba(22, 27, 34, 0.9)), 
+                        linear-gradient(-45deg, var(--color-accent-start), var(--color-accent-end), #0D1117, #161B22);
+            background-size: 400% 400%;
+            animation: gradient-bg 15s ease infinite;
+        }
+
+        .hero__content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); /* <-- ADDED FOR PROFESSIONAL LOOK */
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--color-primary);
+            opacity: 0.9;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .hero__cta {
+            margin-top: var(--spacing-lg);
+        }
+        
+        .hero__trust-indicator {
+            margin-top: var(--spacing-md);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* 7. SERVICES SECTION */
+        .services-grid {
+            display: grid;
+            gap: var(--spacing-lg);
+        }
+
+        .service-card {
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--border-radius);
+            padding: var(--spacing-lg);
+            text-align: center;
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed), border-color var(--transition-speed);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-strong);
+            border-color: var(--color-accent-start);
+        }
+        
+        .service-card__icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto var(--spacing-md);
+            background: var(--gradient-accent);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .service-card__icon svg {
+            width: 32px;
+            height: 32px;
+            color: white;
+        }
+        
+        .service-card h3 {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* 8. PROCESS SECTION */
+        .process {
+            background-color: var(--color-surface);
+            border-top: 1px solid var(--color-border);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .process-flow {
+            display: grid;
+            gap: var(--spacing-lg);
+            position: relative;
+        }
+        
+        .process-step {
+            padding: var(--spacing-md);
+            text-align: center;
+        }
+        
+        .process-step__number {
+            font-size: 3rem;
+            font-weight: 700;
+            font-family: var(--font-heading);
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            line-height: 1;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* 9. PORTFOLIO SECTION */
+        .portfolio-grid {
+            display: grid;
+            gap: var(--spacing-lg);
+        }
+        
+        .portfolio-card {
+            background-color: var(--color-surface);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            border: 1px solid var(--color-border);
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+        }
+        
+        .portfolio-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .portfolio-card__image {
+            height: 250px;
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--color-secondary);
+        }
+        
+        .portfolio-card__image svg {
+            width: 50px;
+            height: 50px;
+        }
+        
+        .portfolio-card__content {
+            padding: var(--spacing-md);
+        }
+
+        .portfolio-card__category {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-accent-start);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        /* 10. PRICING SECTION */
+        .pricing-grid {
+            display: grid;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+        
+        .pricing-card {
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--border-radius);
+            padding: var(--spacing-lg);
+            text-align: center;
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+        }
+
+        /* <-- ADDED HOVER EFFECT FOR NON-POPULAR CARDS */
+        .pricing-card:not(.pricing-card--popular):hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .pricing-card--popular {
+            transform: scale(1.05);
+            border: 2px solid var(--color-accent-start);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(138, 43, 226, 0.3);
+        }
+        
+        .pricing-card--popular::before {
+            content: 'MOST POPULAR';
+            position: absolute;
+            top: 20px;
+            right: -45px;
+            background: var(--gradient-accent);
+            color: white;
+            padding: 5px 40px;
+            transform: rotate(45deg);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .pricing-card__plan {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .pricing-card__price {
+            font-size: 3rem;
+            font-weight: 700;
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .pricing-card__price span {
+            font-size: 1rem;
+            color: var(--color-secondary);
+            font-weight: 400;
+        }
+        
+        .pricing-card__features {
+            margin: var(--spacing-lg) 0;
+            text-align: left;
+        }
+        
+        .pricing-card__features li {
+            margin-bottom: var(--spacing-sm);
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .pricing-card__features li::before {
+            content: '✓';
+            color: var(--color-accent-start);
+            position: absolute;
+            left: 0;
+        }
+        
+        /* 11. TEAM SECTION */
+        .team {
+            background-color: var(--color-surface);
+        }
+
+        .team-grid {
+            display: grid;
+            gap: var(--spacing-lg);
+        }
+        
+        .team-member {
+            text-align: center;
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed); /* <-- ADDED TRANSITION */
+        }
+
+        /* <-- ADDED TEAM HOVER EFFECT */
+        .team-member:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .team-member__avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto var(--spacing-md);
+            background: var(--gradient-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: white;
+            border: 3px solid var(--color-surface);
+            box-shadow: 0 0 0 3px var(--color-accent-start);
+        }
+
+        .team-member__name {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            color: var(--color-primary);
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .team-member__role {
+            font-size: 0.9rem;
+            color: var(--color-accent-start);
+            font-weight: 500;
+        }
+
+        /* 12. TESTIMONIALS SECTION */
+        .testimonials-grid {
+            display: grid;
+            gap: var(--spacing-lg);
+        }
+        
+        .testimonial-card {
+            background-color: var(--color-surface);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            border-left: 5px solid var(--color-accent-start);
+        }
+        
+        .testimonial-card__text {
+            font-style: italic;
+            margin-bottom: var(--spacing-md);
+            font-size: 1.1rem;
+        }
+        
+        .testimonial-card__author {
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+        
+        .testimonial-card__author span {
+            display: block;
+            font-weight: 400;
+            font-size: 0.9rem;
+            color: var(--color-secondary);
+        }
+
+        /* 13. FAQ SECTION */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .faq-item summary {
+            padding: var(--spacing-md) 0;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--color-primary);
+            cursor: pointer;
+            list-style: none; /* Hide default marker */
+            position: relative;
+            padding-right: 30px;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: '+';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            color: var(--color-accent-start);
+            transition: transform var(--transition-speed);
+        }
+        
+        .faq-item[open] summary::after {
+            transform: translateY(-50%) rotate(45deg);
+        }
+
+        .faq-item div {
+            padding-bottom: var(--spacing-md);
+        }
+
+        /* 14. CONTACT SECTION */
+        .contact {
+            background-color: var(--color-surface);
+        }
+        
+        .contact-form {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .form-group {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: var(--spacing-xs);
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: var(--spacing-sm);
+            background-color: var(--color-background);
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            color: var(--color-primary);
+            font-family: var(--font-body);
+            transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-accent-start);
+            box-shadow: 0 0 0 3px rgba(138, 43, 226, 0.3); /* <-- ENHANCED FOCUS STATE */
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .error-message {
+            color: #ff6b6b;
+            font-size: 0.9rem;
+            margin-top: var(--spacing-xs);
+            display: none;
+        }
+
+        #form-status {
+            text-align: center;
+            margin-top: var(--spacing-md);
+            font-weight: 600;
+        }
+        
+        #form-status.success { color: #4ade80; }
+        #form-status.error { color: #ff6b6b; }
+        
+        /* 15. FOOTER SECTION */
+        .site-footer {
+            padding: var(--spacing-xl) 0;
+            border-top: 1px solid var(--color-border);
+            text-align: center;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--spacing-md);
+            margin-top: 15px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: var(--spacing-md);
+            font-size: 1.5rem;
+        }
+
+        .social-links a {
+            color: var(--color-secondary);
+        }
+        
+        .social-links a:hover {
+            color: var(--color-primary);
+        }
+        
+        .social-links svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .copyright {
+            font-size: 0.9rem;
+        }
+
+        /* 16. RESPONSIVE DESIGN (MEDIA QUERIES) */
+        
+        /* Tablets and larger */
+        @media (min-width: 768px) {
+            h1 { font-size: 3.5rem; }
+            h2 { font-size: 2.5rem; }
+            
+            .hero h1 { font-size: 4rem; }
+            
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            
+            .process-flow { grid-template-columns: repeat(2, 1fr); }
+            
+            .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+            
+            .pricing-grid { grid-template-columns: repeat(3, 1fr); }
+            
+            .team-grid { grid-template-columns: repeat(3, 1fr); }
+
+            .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+            
+            .footer-content {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+        
+        /* Desktops and larger */
+        @media (min-width: 1024px) {
+            .services-grid { grid-template-columns: repeat(3, 1fr); }
+            
+            .process-flow { 
+                grid-template-columns: repeat(4, 1fr);
+                position: relative;
+            }
+
+            .process-step:not(:last-child)::after {
+                content: '';
+                position: absolute;
+                top: 50px; /* Adjust vertical position */
+                left: 100%;
+                transform: translateX(-50%);
+                width: 70%;
+                height: 2px;
+                background: repeating-linear-gradient(
+                    90deg,
+                    var(--color-accent-start),
+                    var(--color-accent-start) 6px,
+                    transparent 6px,
+                    transparent 12px
+                );
+            }
+            
+            .team-grid { grid-template-columns: repeat(4, 1fr); }
+
+            .testimonials-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        /* <-- ADDED BREAKPOINT for very large screens to improve layout */
+        @media (min-width: 1440px) {
+            .container {
+                max-width: 1280px;
+            }
+            .team-grid {
+                grid-template-columns: repeat(5, 1fr);
+            }
+        }
+
+        /* Mobile Menu Specifics */
+        @media (max-width: 767px) {
+            .main-nav {
+                position: fixed;
+                top: 0;
+                right: 0;
+                width: 100%;
+                height: 100vh;
+                background-color: var(--color-background);
+                transform: translateX(100%);
+                transition: transform 0.3s ease-in-out;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            
+            .main-nav.active {
+                transform: translateX(0);
+            }
+            
+            .main-nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .nav-toggle {
+                display: block;
+            }
+            
+            .nav-toggle.active .hamburger {
+                background-color: transparent;
+            }
+            
+            .nav-toggle.active .hamburger::before {
+                transform: translateY(8px) rotate(45deg);
+            }
+            
+            .nav-toggle.active .hamburger::after {
+                transform: translateY(-8px) rotate(-45deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===============Header==================== -->
+    <header class="site-header" id="site-header">
+        <div class="container">
+            <a href="#hero" class="logo">PATRICK <span>MEDIA AGENCY</span></a>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Work</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#team" class="nav-link">Team</a></li>
+                    <li><a href="#contact" class="nav-link btn btn--secondary">Get Quote</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero__content reveal">
+                    <h1>We Build Your Audience. You Build Your Empire.</h1>
+                    <p>
+                        We create viral shorts, engaging reels & premium long-form content that accelerates your channel growth.
+                        This is a professional, paid content service for serious creators.
+                    </p>
+                    <div class="hero__cta">
+                        <a href="#pricing" class="btn btn--primary pulse">View Content Packages</a>
+                    </div>
+                    <p class="hero__trust-indicator">Trusted by 200+ creators • 1000+ assets delivered</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2>Content That Converts</h2>
+                    <p>Our packages are designed to maximize engagement and growth across all major platforms. We handle the creation, you focus on being the creator.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" /></svg>
+                        </div>
+                        <h3>Viral Short-Form Content</h3>
+                        <p>High-energy, attention-grabbing Shorts & Reels engineered for virality using proven editing techniques and trend analysis.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9A2.25 2.25 0 0 0 13.5 5.25h-9A2.25 2.25 0 0 0 2.25 7.5v9A2.25 2.25 0 0 0 4.5 18.75Z" /></svg>
+                        </div>
+                        <h3>Premium Long-Form Videos</h3>
+                        <p>Professionally edited YouTube videos with dynamic graphics, crisp audio, and compelling storytelling to boost watch time and subscriber loyalty.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z" /></svg>
+                        </div>
+                        <h3>Content Strategy & Analytics</h3>
+                        <p>Beyond editing, we provide data-driven insights on what to create next, optimizing your content calendar for maximum impact and audience growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section process" id="process">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2>Our 4-Step Growth Formula</h2>
+                    <p>A streamlined and transparent process to take your raw footage and turn it into polished, high-performing content.</p>
+                </div>
+                <div class="process-flow">
+                    <div class="process-step reveal">
+                        <div class="process-step__number">01</div>
+                        <h3>Consultation & Strategy</h3>
+                        <p>We start by understanding your brand, audience, and goals to create a tailored content strategy.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="process-step__number">02</div>
+                        <h3>Submit Your Footage</h3>
+                        <p>Easily upload your raw video files to our secure, dedicated client portal. We handle the rest.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="process-step__number">03</div>
+                        <h3>Creation & Review</h3>
+                        <p>Our expert editors work their magic. You'll receive a draft for review and one round of revisions.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="process-step__number">04</div>
+                        <h3>Deliver & Dominate</h3>
+                        <p>Receive your final, ready-to-publish content, optimized for each platform to maximize reach.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="portfolio">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2>Results We've Delivered</h2>
+                    <p>We don't just make content: we drive results. Here's a glimpse of the growth we've powered for our clients.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card reveal">
+                        <div class="portfolio-card__image">
+                             <img src="media/yt-shorts.webp">
+                        </div>
+                        <div class="portfolio-card__content">
+                            <p class="portfolio-card__category">YouTube Shorts Campaign</p>
+                            <h3>From 1k to 100k Subscribers</h3>
+                            <p>For a gaming creator, we produced a series of 30 viral shorts, resulting in a 10,000% subscriber increase in 60 days.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card reveal">
+                        <div class="portfolio-card__image">
+                            <img src="media/insta.webp">
+                        </div>
+                        <div class="portfolio-card__content">
+                            <p class="portfolio-card__category">Instagram Reels Makeover</p>
+                            <h3>5M+ Views in One Month</h3>
+                            <p>A lifestyle influencer saw their engagement skyrocket after we implemented a high-energy, trend-focused Reels strategy.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card reveal">
+                        <div class="portfolio-card__image">
+                            <img src="media/tech.jpg">
+                        </div>
+                        <div class="portfolio-card__content">
+                            <p class="portfolio-card__category">Long-Form Video Series</p>
+                            <h3>Doubled AdSense Revenue</h3>
+                            <p>For a tech review channel, we improved video structure and added motion graphics, leading to higher watch time and a 2x revenue increase.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card reveal">
+                        <div class="portfolio-card__image">
+                            <img src="media/podcast.webp">
+                        </div>
+                        <div class="portfolio-card__content">
+                            <p class="portfolio-card__category">Podcast to Clip Conversion</p>
+                            <h3>Cross-Platform Brand Growth</h3>
+                            <p>We repurposed a finance podcast into 50+ viral clips for TikTok and YouTube, establishing a powerful new audience acquisition funnel.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="pricing">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2>Transparent Pricing for Growth</h2>
+                    <p>Choose a professional package that fits your content needs. No hidden fees, just predictable, high-quality output every month.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card reveal">
+                        <h3 class="pricing-card__plan">Starter</h3>
+                        <p class="pricing-card__price">$499<span>/month</span></p>
+                        <ul class="pricing-card__features">
+                            <li>15 Short-Form Videos (Reels/Shorts)</li>
+                            <li>1 Long-Form Video (up to 15 min)</li>
+                            <li>Basic Editing & Captions</li>
+                            <li>1 Round of Revisions</li>
+                            <li>Standard 72-hour Turnaround</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--secondary">Get Started</a>
+                    </div>
+                    
+                    <div class="pricing-card pricing-card--popular reveal">
+                        <h3 class="pricing-card__plan">Growth</h3>
+                        <p class="pricing-card__price">$999<span>/month</span></p>
+                        <ul class="pricing-card__features">
+                            <li>30 Short-Form Videos (Reels/Shorts)</li>
+                            <li>4 Long-Form Videos (up to 20 min)</li>
+                            <li>Advanced Editing & Motion Graphics</li>
+                            <li>2 Rounds of Revisions</li>
+                            <li>Priority 48-hour Turnaround</li>
+                            <li>Thumbnail Design Included</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary">Order Content Package</a>
+                    </div>
+                    
+                    <div class="pricing-card reveal">
+                        <h3 class="pricing-card__plan">Creator Pro</h3>
+                        <p class="pricing-card__price">$1899<span>/month</span></p>
+                        <ul class="pricing-card__features">
+                            <li>50 Short-Form Videos (Reels/Shorts)</li>
+                            <li>8 Long-Form Videos (up to 30 min)</li>
+                            <li>Pro Editing & Custom Animations</li>
+                            <li>Unlimited Revisions</li>
+                            <li>Express 24-hour Turnaround</li>
+                            <li>Full Content Strategy & Analytics</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--secondary">Schedule Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section team" id="team">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2>Our Visionary Team</h2>
+                    <p>The strategists, creatives, and masterminds dedicated to amplifying your voice and growing your channel.</p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-member reveal"><div class="team-member__avatar">PZ</div><h4 class="team-member__name">Patrick Moz</h4><p class="team-member__role">CEO & Content Planer</p></div>
+                    <div class="team-member reveal"><div class="team-member__avatar">JA</div><h4 class="team-member__name">Jack Andrew</h4><p class="team-member__role">Professional Editor</p></div>
+                    <div class="team-member reveal"><div class="team-member__avatar">AL</div><h4 class="team-member__name">Ana Lusy</h4><p class="team-member__role">Content Writer</p></div>
+                    <div class="team-member reveal"><div class="team-member__avatar">ML</div><h4 class="team-member__name">Maya Lusy</h4><p class="team-member__role">Social Media Manager</p></div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="testimonials">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2>What Our Creators Say</h2>
+                    <p>We're proud to be a trusted growth partner for creators of all sizes.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal">
+                        <p class="testimonial-card__text">"Working with Patrick was a game-changer. My editing queue was a nightmare, and now I just send them footage and get back viral-ready clips. My growth has been explosive."</p>
+                        <p class="testimonial-card__author">Alex "GameSphere" Chen<span>1.2M YouTube Subscribers</span></p>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <p class="testimonial-card__text">"The professionalism and speed are unmatched. They understand the nuances of short-form content better than anyone. It's the best investment I've made in my channel."</p>
+                        <p class="testimonial-card__author">Jessica "FitLife" Rodriguez<span>750k Instagram Followers</span></p>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <p class="testimonial-card__text">"As a solo creator, burnout is real. Patrick freed up 20+ hours a week for me, allowing me to focus on creating better core content. The quality is consistently top-tier."</p>
+                        <p class="testimonial-card__author">Ben "TechCraft" Miller<span>300k TikTok Followers</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Have questions? We have answers. Here are some of the most common inquiries from creators.</p>
+                </div>
+                <div class="faq-container reveal">
+                    <details class="faq-item">
+                        <summary>What kind of content do you specialize in?</summary>
+                        <div><p>We specialize in creating engaging short-form video content (YouTube Shorts, Instagram Reels, TikToks) and professionally polished long-form videos for YouTube. Our expertise lies in editing that is optimized for audience retention and virality.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How do I send you my raw video files?</summary>
+                        <div><p>Once you sign up for a package, you'll get access to a dedicated, secure cloud folder (e.g., Google Drive or Dropbox). You can easily upload all your raw footage there, and we'll be notified automatically to begin the creation process.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What is the turnaround time for videos?</summary>
+                        <div><p>Turnaround time depends on your package. Our standard is 72 hours, but we offer priority options with turnarounds as fast as 24 hours for our Creator Pro clients. We pride ourselves on speed without sacrificing quality.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I request revisions if I'm not happy with a video?</summary>
+                        <div><p>Absolutely. Revisions are a key part of our process. The number of revision rounds included depends on your chosen package. We work with you to ensure the final product perfectly matches your vision and brand.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Is this a recurring monthly service?</summary>
+                        <div><p>Yes, our packages are structured as monthly subscriptions to provide you with a consistent and predictable flow of content. This allows us to become a true extension of your team and build a long-term growth strategy together. You can upgrade, downgrade, or cancel your plan at the end of any monthly cycle.</p></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2>Ready to Scale Your Content?</h2>
+                    <p>Fill out the form below to order a package or schedule a free consultation. Let's build your audience together.</p>
+                </div>
+                <form class="contact-form reveal" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required>
+                        <span class="error-message" id="name-error">Name is required.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
+                        <span class="error-message" id="email-error">Please enter a valid email.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="package">Choose a Package</label>
+                        <select id="package" name="package" class="form-control" required>
+                            <option value="">Select a package...</option>
+                            <option value="starter">Starter - $499/mo</option>
+                            <option value="growth">Growth - $999/mo</option>
+                            <option value="creator_pro">Creator Pro - $1899/mo</option>
+                            <option value="consultation">General Inquiry / Consultation</option>
+                        </select>
+                         <span class="error-message" id="package-error">Please select a package.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" class="form-control" placeholder="Tell us about your channel and your content goals..." required></textarea>
+                        <span class="error-message" id="message-error">Message is required.</span>
+                    </div>
+                    <div style="text-align: center;">
+                        <button type="submit" class="btn btn--primary">Send Message</button>
+                    </div>
+                    <p id="form-status"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="logo">PATRICK <span>MEDIA AGENCY</span></a>
+                <div class="social-links">
+                    <a href="#" aria-label="YouTube"><i class="ri-facebook-circle-fill"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="ri-tiktok-line"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="ri-twitter-x-fill"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025 CHODU CID. All Rights Reserved.</p>
+                <p class="copyright">Devloped By Daniyal Ahmed</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // 1. STICKY HEADER
+            const header = document.getElementById('site-header');
+            const stickyThreshold = 50; // Pixels to scroll before header becomes sticky
+
+            const handleScroll = () => {
+                if (window.scrollY > stickyThreshold) {
+                    header.classList.add('sticky');
+                } else {
+                    header.classList.remove('sticky');
+                }
+            };
+
+            window.addEventListener('scroll', handleScroll);
+
+            // 2. MOBILE NAVIGATION TOGGLE
+            const navToggle = document.getElementById('nav-toggle');
+            const mainNav = document.getElementById('main-nav');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            navToggle.addEventListener('click', () => {
+                navToggle.classList.toggle('active');
+                mainNav.classList.toggle('active');
+            });
+            
+            // Close mobile menu when a link is clicked
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (mainNav.classList.contains('active')) {
+                        navToggle.classList.remove('active');
+                        mainNav.classList.remove('active');
+                    }
+                });
+            });
+
+            // 3. SMOOTH SCROLLING FOR ANCHOR LINKS
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // 4. SCROLL-REVEAL ANIMATIONS
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            revealElements.forEach(el => {
+                revealObserver.observe(el);
+            });
+
+            // 5. CONTACT FORM VALIDATION
+            const form = document.getElementById('contact-form');
+            const formStatus = document.getElementById('form-status');
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                let isValid = true;
+
+                // Fields
+                const name = document.getElementById('name');
+                const email = document.getElementById('email');
+                const pkg = document.getElementById('package');
+                const message = document.getElementById('message');
+                
+                // Error spans
+                const nameError = document.getElementById('name-error');
+                const emailError = document.getElementById('email-error');
+                const packageError = document.getElementById('package-error');
+                const messageError = document.getElementById('message-error');
+
+                // Reset errors
+                [nameError, emailError, packageError, messageError].forEach(err => err.style.display = 'none');
+                
+                // Validate Name
+                if (name.value.trim() === '') {
+                    nameError.style.display = 'block';
+                    isValid = false;
+                }
+
+                // Validate Email
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email.value.trim())) {
+                    emailError.style.display = 'block';
+                    isValid = false;
+                }
+
+                // Validate Package
+                if (pkg.value === '') {
+                    packageError.style.display = 'block';
+                    isValid = false;
+                }
+
+                // Validate Message
+                if (message.value.trim() === '') {
+                    messageError.style.display = 'block';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    formStatus.textContent = 'Sending...';
+                    formStatus.className = 'info';
+
+                    // --- BACKEND INTEGRATION PLACEHOLDER ---
+                    // In a real application, you would send the form data to a server here.
+                    // For example, using fetch():
+                    
+                    const formData = new FormData(form);
+                    fetch('YOUR_BACKEND_ENDPOINT', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        formStatus.textContent = 'Message sent successfully!';
+                        formStatus.className = 'success';
+                        form.reset();
+                    })
+                    .catch(error => {
+                        formStatus.textContent = 'An error occurred. Please try again.';
+                        formStatus.className = 'error';
+                    });
+                    
+                    
+                    // This is a simulation for demonstration purposes.
+                    setTimeout(() => {
+                        formStatus.textContent = 'Message sent successfully! We will be in touch shortly.';
+                        formStatus.className = 'success';
+                        form.reset();
+                        setTimeout(() => { formStatus.textContent = ''; }, 5000);
+                    }, 1000);
+                    
+                } else {
+                    formStatus.textContent = 'Please correct the errors above.';
+                    formStatus.className = 'error';
+                }
+            });
+        });
+    </script>
+
+    </body>
+</html>
